@@ -1,11 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undertone: hear the feeling in a sentence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-    <h1>APP IS WORKING</h1>
+<canvas id="sky" aria-hidden="true"></canvas>
+<main>
+  <header><b>Undertone</b><span id="status" role="status">Checking the server…</span></header>
+  <section>
+    <h1>What is your sentence really feeling?</h1>
+    <textarea id="text" maxlength="2000" placeholder="Type a sentence in English" aria-label="Sentence to analyze"></textarea>
+    <div class="row"><span><span id="count">0</span> / 2000, Ctrl + Enter to analyze</span><button id="go">Analyze feeling</button></div>
+    <div class="chips" id="samples"></div>
+    <p id="error" role="alert"></p>
+  </section>
+  <section aria-live="polite">
+    <span id="face">💬</span>
+    <h2 id="name">Listening</h2>
+    <p id="sub">Your result will appear here.</p>
+    <div id="bars"></div>
+  </section>
+  <div id="history"></div>
+</main>
+<script src="/static/script.js"></script>
 </body>
 </html>
